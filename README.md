@@ -1,32 +1,23 @@
-Project Title
-Short one-line description of the project.
+# Nut and Bolt Detection System
 
-Table of contents (optional)
+A computer vision-based inspection system for real-time detection, classification, and size measurement of nuts and bolts using **OpenCV** and **YOLOv8**.  
+Designed for automated quality control in industrial applications, with defect detection and dimensional analysis capabilities.
 
-About
-Requirements
-Installation
-Usage
-Development
-Tests
-Contributing
-License
-Contact
-About
-A short paragraph describing what this project does and why.
+## 🚀 Features  
+- Real-time object detection of nuts and bolts  
+- Defect identification (e.g., missing parts, incorrect sizes)  
+- Size measurement using Region of Interest (ROI) and scale reference  
+- Live camera feed integration  
+- User-friendly GUI built with **CustomTkinter**
 
-Requirements
-This project uses a Python virtual environment. All required Python libraries are in requirements.txt. To generate your requirements file from your current venv:
+## ⚙️ Installation  
 
-Activate your virtual environment, then run:
-Unix/macOS: source venv/bin/activate
-Windows (PowerShell): .\venv\Scripts\Activate.ps1
-Export dependencies:
-pip freeze > requirements.txt
-Install dependencies
-Create and activate a virtual environment:
-python3 -m venv venv
-Unix/macOS: source venv/bin/activate
-Windows: venv\Scripts\activate
-Install dependencies:
-pip install -r requirements.txt
+## 1. Clone the repository  
+   git clone https://github.com/your-username/nut-bolt-detection.git
+   cd nut-bolt-detection
+## 2. Create and activate a virtual environment (optional but recommended)
+  python -m venv venv
+  source venv/bin/activate   # On Windows: venv\Scripts\activate
+## 3. Install required dependencies
+  pip install -r requirements.txt
+
